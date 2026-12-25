@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Glow Studio Salon</title>
+<meta name="description" content="Hair and beauty studio in Houston. Cuts, colour and styling in a calm Houston studio, with honest advice about what suits your hair.">
+<style>:root{--accent:#b04a7a;--dark:#3d2436;--soft:#faeef4}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,'Times New Roman',serif;color:#222;line-height:1.6;background:#fff}
+a{color:inherit;text-decoration:none}
+.top{background:var(--dark);color:#fff;padding:10px 20px;font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;max-width:1100px;margin:auto;flex-wrap:wrap;gap:12px}
+.logo{font-size:26px;font-weight:bold;color:var(--dark)}
+nav a{margin-left:20px;font-size:16px}
+nav a:hover{color:var(--accent)}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 28px;border-radius:30px;font-size:16px;border:none;cursor:pointer}
+.btn:hover{opacity:.9}
+.hero{background:var(--soft);padding:70px 20px;text-align:center}
+.hero h1{font-size:44px;color:var(--dark);max-width:760px;margin:0 auto 16px;line-height:1.2}
+.hero p{font-size:19px;max-width:640px;margin:0 auto 28px;color:#444}
+section{max-width:1100px;margin:auto;padding:60px 20px}
+h2{font-size:32px;color:var(--dark);margin-bottom:12px;text-align:center}
+.sub{text-align:center;color:#555;max-width:620px;margin:0 auto 36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+.card{background:#fff;border:1px solid #e5e5e5;border-top:4px solid var(--accent);border-radius:10px;padding:26px}
+.card h3{color:var(--dark);margin-bottom:8px;font-size:20px}
+.band{background:var(--dark);color:#fff;text-align:center;padding:56px 20px}
+.band h2{color:#fff}
+.faq{max-width:760px;margin:auto}
+.faq div{border-bottom:1px solid #e5e5e5;padding:18px 0}
+.faq h3{color:var(--dark);margin-bottom:6px}
+form{max-width:560px;margin:auto;display:grid;gap:14px}
+input,textarea{padding:13px;border:1px solid #ccc;border-radius:8px;font-size:16px;font-family:inherit;width:100%}
+footer{background:var(--dark);color:#ddd;padding:40px 20px;text-align:center;font-size:15px}
+footer .demo{margin-top:14px;font-size:13px;color:#aaa}
+@media(max-width:640px){.hero h1{font-size:32px}nav a{margin-left:12px}}
+</style>
+</head>
+<body>
+<div class="top"><span>Houston, Texas</span><span>Call us: (555) 010-2030</span></div>
+<header>
+<a class="logo" href="index.html">Glow Studio Salon</a>
+<nav><a href="index.html">Home</a><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+</header>
+
+<div class="hero"><h1>Contact us</h1><p>Call (555) 010-2030 or send the form below. We reply the same working day.</p></div>
+<section><form onsubmit="alert('Thank you. This demo form does not send messages yet.');return false;">
+<input type="text" placeholder="Your name" required>
+<input type="tel" placeholder="Your phone number" required>
+<textarea rows="5" placeholder="How can we help?" required></textarea>
+<button class="btn" type="submit">Send message</button>
+</form></section>
+
+<footer>
+<p><strong>Glow Studio Salon</strong> · Houston, Texas · (555) 010-2030</p>
+<p>Open Monday to Saturday, 9am to 6pm</p>
+<p class="demo">Demo website concept created for portfolio purposes. Business name, phone and details are placeholders.</p>
+</footer>
+</body>
+</html>
