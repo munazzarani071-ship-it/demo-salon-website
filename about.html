@@ -7,51 +7,91 @@
 <meta name="description" content="Hair and beauty studio in Houston. Cuts, colour and styling in a calm Houston studio, with honest advice about what suits your hair.">
 <style>:root{--accent:#b04a7a;--dark:#3d2436;--soft:#faeef4}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Georgia,'Times New Roman',serif;color:#222;line-height:1.6;background:#fff}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',Arial,sans-serif;color:#2b2b2b;line-height:1.65;background:#fff}
 a{color:inherit;text-decoration:none}
-.top{background:var(--dark);color:#fff;padding:10px 20px;font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-header{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;max-width:1100px;margin:auto;flex-wrap:wrap;gap:12px}
-.logo{font-size:26px;font-weight:bold;color:var(--dark)}
-nav a{margin-left:20px;font-size:16px}
+.top{background:var(--dark);color:#fff;padding:9px 20px;font-size:14px}
+.top div{max-width:1150px;margin:auto;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+header{position:sticky;top:0;background:rgba(255,255,255,.96);box-shadow:0 2px 14px rgba(0,0,0,.08);z-index:10}
+.head{max-width:1150px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:16px 20px;flex-wrap:wrap;gap:12px}
+.logo{font-size:25px;font-weight:800;color:var(--dark);letter-spacing:-.5px}
+.logo span{color:var(--accent)}
+nav a{margin-left:22px;font-weight:600;font-size:15px}
 nav a:hover{color:var(--accent)}
-.btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 28px;border-radius:30px;font-size:16px;border:none;cursor:pointer}
-.btn:hover{opacity:.9}
-.hero{background:var(--soft);padding:70px 20px;text-align:center}
-.hero h1{font-size:44px;color:var(--dark);max-width:760px;margin:0 auto 16px;line-height:1.2}
-.hero p{font-size:19px;max-width:640px;margin:0 auto 28px;color:#444}
-section{max-width:1100px;margin:auto;padding:60px 20px}
-h2{font-size:32px;color:var(--dark);margin-bottom:12px;text-align:center}
-.sub{text-align:center;color:#555;max-width:620px;margin:0 auto 36px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
-.card{background:#fff;border:1px solid #e5e5e5;border-top:4px solid var(--accent);border-radius:10px;padding:26px}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:14px 32px;border-radius:32px;font-weight:700;border:none;cursor:pointer;font-size:16px;box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:#fff;color:var(--dark)}
+.hero{position:relative;color:#fff;overflow:hidden}
+.hero img{width:100%;height:560px;object-fit:cover;display:block}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.68),rgba(0,0,0,.25))}
+.hero .inner{position:absolute;inset:0;max-width:1150px;margin:auto;padding:0 20px;display:flex;flex-direction:column;justify-content:center}
+.badge{display:inline-block;background:var(--accent);padding:6px 16px;border-radius:20px;font-size:13px;font-weight:700;letter-spacing:1px;text-transform:uppercase;width:fit-content;margin-bottom:18px}
+.hero h1{font-size:52px;line-height:1.12;max-width:640px;margin-bottom:16px}
+.hero p{font-size:19px;max-width:560px;margin-bottom:28px;color:#f2f2f2}
+.hero .row{display:flex;gap:14px;flex-wrap:wrap}
+.trust{background:var(--soft)}
+.trust div{max-width:1150px;margin:auto;padding:22px 20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;font-weight:700;color:var(--dark)}
+section{max-width:1150px;margin:auto;padding:72px 20px}
+.kicker{text-align:center;color:var(--accent);font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:13px;margin-bottom:8px}
+h2{font-size:36px;color:var(--dark);margin-bottom:12px;text-align:center;line-height:1.2}
+.sub{text-align:center;color:#5a5a5a;max-width:640px;margin:0 auto 42px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.card{background:#fff;border:1px solid #ececec;border-radius:16px;padding:30px;box-shadow:0 6px 24px rgba(0,0,0,.06);transition:.2s}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(0,0,0,.12)}
+.icon{width:54px;height:54px;border-radius:14px;background:var(--soft);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:800;margin-bottom:16px}
 .card h3{color:var(--dark);margin-bottom:8px;font-size:20px}
-.band{background:var(--dark);color:#fff;text-align:center;padding:56px 20px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.split img{width:100%;border-radius:18px;box-shadow:0 16px 40px rgba(0,0,0,.16)}
+.split h2{text-align:left}
+.check{list-style:none;margin-top:18px}
+.check li{padding:9px 0 9px 34px;position:relative;font-size:17px}
+.check li:before{content:'✓';position:absolute;left:0;top:7px;width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800}
+.band{background:linear-gradient(120deg,var(--dark),var(--accent));color:#fff;text-align:center;padding:70px 20px}
 .band h2{color:#fff}
-.faq{max-width:760px;margin:auto}
-.faq div{border-bottom:1px solid #e5e5e5;padding:18px 0}
+.band p{max-width:600px;margin:0 auto 28px;font-size:18px}
+.price{text-align:center}
+.price .amount{font-size:38px;font-weight:800;color:var(--dark);margin:10px 0}
+.price ul{list-style:none;color:#555;margin:16px 0 24px}
+.price li{padding:6px 0}
+.price.featured{border:2px solid var(--accent);transform:scale(1.03)}
+.faq{max-width:800px;margin:auto}
+.faq div{border:1px solid #ececec;border-radius:12px;padding:22px 26px;margin-bottom:14px;background:#fff}
 .faq h3{color:var(--dark);margin-bottom:6px}
-form{max-width:560px;margin:auto;display:grid;gap:14px}
-input,textarea{padding:13px;border:1px solid #ccc;border-radius:8px;font-size:16px;font-family:inherit;width:100%}
-footer{background:var(--dark);color:#ddd;padding:40px 20px;text-align:center;font-size:15px}
-footer .demo{margin-top:14px;font-size:13px;color:#aaa}
-@media(max-width:640px){.hero h1{font-size:32px}nav a{margin-left:12px}}
+form{max-width:580px;margin:auto;display:grid;gap:14px;background:#fff;padding:34px;border-radius:16px;box-shadow:0 10px 34px rgba(0,0,0,.1)}
+input,textarea,select{padding:14px;border:1px solid #d8d8d8;border-radius:10px;font-size:16px;font-family:inherit;width:100%}
+footer{background:var(--dark);color:#d9d9d9;padding:56px 20px 30px}
+.foot{max-width:1150px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:34px}
+footer h4{color:#fff;margin-bottom:12px;font-size:17px}
+footer a{display:block;padding:4px 0}
+footer .demo{max-width:1150px;margin:34px auto 0;padding-top:18px;border-top:1px solid rgba(255,255,255,.18);font-size:13px;color:#aaa;text-align:center}
+.pagehero{background:linear-gradient(120deg,var(--dark),var(--accent));color:#fff;padding:64px 20px;text-align:center}
+.pagehero h1{font-size:42px;margin-bottom:10px}
+.pagehero p{max-width:620px;margin:auto;color:#f0f0f0;font-size:18px}
+@media(max-width:760px){.hero img{height:480px}.hero h1{font-size:34px}.split{grid-template-columns:1fr}nav a{margin-left:13px}h2{font-size:29px}}
 </style>
 </head>
 <body>
-<div class="top"><span>Houston, Texas</span><span>Call us: (555) 010-2030</span></div>
-<header>
-<a class="logo" href="index.html">Glow Studio Salon</a>
+<div class="top"><div><span>Houston, Texas</span><span>Mon to Sat, 9am to 6pm &nbsp;·&nbsp; Call (555) 010-2030</span></div></div>
+<header><div class="head">
+<a class="logo" href="index.html">Glow <span>Studio Salon</span></a>
 <nav><a href="index.html">Home</a><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
-</header>
+</div></header>
 
-<div class="hero"><h1>About Glow Studio Salon</h1><p>Hair and beauty studio in Houston</p></div>
-<section><p style="max-width:760px;margin:auto;font-size:18px">Glow Studio Salon is a hair and beauty studio in Houston. We believe good hair starts with honest advice, gentle products and enough time to do the work properly.</p></section>
-<section><h2>How we work</h2><p class="sub">Three simple steps, every time.</p><div class="grid"><div class="card"><h3>1. Listen first</h3><p>We hear what you need before suggesting anything.</p></div><div class="card"><h3>2. Explain clearly</h3><p>Options and prices are shared in plain words.</p></div><div class="card"><h3>3. Do it properly</h3><p>Careful work, finished cleanly and checked with you.</p></div></div></section>
+<div class="pagehero"><h1>About Glow Studio Salon</h1><p>Hair and beauty studio in Houston</p></div>
+<section><div class="split"><div><p class="kicker" style="text-align:left">Our story</p><h2>Local, honest and easy to talk to</h2>
+<p style="font-size:18px">Glow Studio Salon is a hair and beauty studio in Houston. We believe good hair starts with honest advice, gentle products and enough time to do the work properly.</p>
+<ul class="check"><li><strong>Honest advice.</strong> If a colour will damage your hair, we will tell you and suggest a safer plan.</li><li><strong>Calm studio.</strong> Unhurried appointments, one client at a time.</li><li><strong>Clear pricing.</strong> Prices are confirmed before your service begins.</li></ul></div>
+<img src="hero.jpg" alt="Glow Studio Salon"></div></section>
+<section><p class="kicker">How we work</p><h2>Three simple steps</h2><p class="sub">No confusion, no surprises.</p><div class="grid"><div class="card"><h3>1. Listen first</h3><p>We hear what you need before suggesting anything.</p></div><div class="card"><h3>2. Explain clearly</h3><p>Options and prices are shared in plain words.</p></div><div class="card"><h3>3. Do it properly</h3><p>Careful work, finished cleanly and checked with you.</p></div></div></section>
+<div class="band"><h2>Come and meet the team</h2><p>Book a visit or send us a message today.</p><a class="btn ghost" href="contact.html">Book your visit</a></div>
 
-<footer>
-<p><strong>Glow Studio Salon</strong> · Houston, Texas · (555) 010-2030</p>
-<p>Open Monday to Saturday, 9am to 6pm</p>
-<p class="demo">Demo website concept created for portfolio purposes. Business name, phone and details are placeholders.</p>
+<footer><div class="foot">
+<div><h4>Glow Studio Salon</h4><p>Hair and beauty studio in Houston. Clear advice, honest pricing and work done properly.</p></div>
+<div><h4>Quick links</h4><a href="index.html">Home</a><a href="services.html">Services</a><a href="about.html">About us</a><a href="contact.html">Contact</a></div>
+<div><h4>Contact</h4><p>Houston, Texas<br>Phone: (555) 010-2030<br>Email: hello@example.com</p></div>
+<div><h4>Opening hours</h4><p>Monday to Saturday<br>9:00am to 6:00pm<br>Sunday closed</p></div>
+</div>
+<p class="demo">Demo website concept created for portfolio purposes. Business name, phone, prices and details are placeholders.</p>
 </footer>
 </body>
 </html>
